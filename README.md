@@ -1,5 +1,10 @@
 # Scyrox Hub
 
+## Две версии Scyrox Hub
+
+- **Rust / WebView2 (Windows x64)** — компактная сборка без Electron: [скачать Rust v1.0.0](https://github.com/goggi22/scyrox-hub/releases/tag/rust-v1.0.0), [исходники и инструкция](rust/README.md).
+- **Electron (Windows x64)** — оригинальная версия: [скачать Electron v1.0.0](https://github.com/goggi22/scyrox-hub/releases/tag/v1.0.0). Все старые исходники и релиз сохранены.
+
 Standalone Electron-обёртка для веб-конфигуратора мышей Scyrox ([scyrox.net](https://scyrox.net)) с полноценной поддержкой **WebHID**.
 
 Сделано, чтобы не переключаться на Edge/Chrome для настройки мыши, если основной браузер (например, Zen / Firefox) не поддерживает WebHID.
